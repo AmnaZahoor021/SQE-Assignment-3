@@ -1,0 +1,18 @@
+[
+    {
+        "test": "TC-02 Invalid Name",
+        "result": "PASS"
+    },
+    {
+        "test": "TC-05 Marks Below Minimum",
+        "result": "PASS"
+    },
+    {
+        "test": "TC-06 Marks Zero",
+        "result": "PASS"
+    },
+    {
+        "test": "TC-08 Marks Above Maximum",
+        "result": "PASS"
+    }
+]
