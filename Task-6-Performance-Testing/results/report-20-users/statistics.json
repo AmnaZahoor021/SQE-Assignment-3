@@ -1,0 +1,34 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 200,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 3.0899999999999994,
+    "medianResTime" : 3.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 20.0,
+    "pct1ResTime" : 4.0,
+    "pct2ResTime" : 5.0,
+    "pct3ResTime" : 5.990000000000009,
+    "throughput" : 21.119324181626187,
+    "receivedKBytesPerSec" : 329.41195881731784,
+    "sentKBytesPerSec" : 2.7017885427666313
+  },
+  "GET students API" : {
+    "transaction" : "GET students API",
+    "sampleCount" : 200,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 3.0899999999999994,
+    "medianResTime" : 3.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 20.0,
+    "pct1ResTime" : 4.0,
+    "pct2ResTime" : 5.0,
+    "pct3ResTime" : 5.990000000000009,
+    "throughput" : 21.119324181626187,
+    "receivedKBytesPerSec" : 329.41195881731784,
+    "sentKBytesPerSec" : 2.7017885427666313
+  }
+}
